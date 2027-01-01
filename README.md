@@ -30,11 +30,11 @@ Ingenting kan ødelegges. Alt er som før når du laster siden på nytt.
 
 ## Fra spillet
 
-![Monolitten slippes på taket av Operaen i Bergen, og så kommer pressa](bilder/presse.gif)
+![Monolitten slippes på Operaen og Bryggen i Bergen, og så kommer pressa](bilder/presse.gif)
 
 | Bjørvika | Holmenkollen | Lofoten |
 | --- | --- | --- |
-| ![En bil på vei ned på et parkeringshus i Bjørvika](bilder/bjorvika.jpg) | ![Nidarosdomen over en boligblokk i Holmenkollen](bilder/holmenkollen.jpg) | ![En isbjørn over Ishavskatedralen i Lofoten](bilder/lofoten.jpg) |
+| ![Operaen over Munch og et parkeringshus i Bjørvika](bilder/bjorvika.jpg) | ![Nidarosdomen over en boligblokk i Holmenkollen](bilder/holmenkollen.jpg) | ![En isbjørn over et rosa hotell i Lofoten](bilder/lofoten.jpg) |
 
 ## På mobil
 
