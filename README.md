@@ -6,7 +6,7 @@ Et lite nettleserspill der du stabler dyre ting på en brygge og knuser dem i en
 
 ### [Spill Totalvrak](https://wiltrus.github.io/totalvrak/)
 
-Du trenger datamaskin, mus og tastatur. Ingenting skal installeres.
+Virker på datamaskin, mobil og nettbrett. Ingenting skal installeres.
 
 ## Slik spiller du
 
@@ -19,6 +19,8 @@ Du får et sted, en sum og noen sekunder. Knus for hele summen før tiden går u
 | **W** | Knus alt som står der |
 | **L** | Lyd av og på |
 | **M** | Meny der du kan skru på alt i spillet. Endringene forsvinner når du laster siden på nytt |
+
+På mobil drar du tingen bort på brygga og slipper den ved å løfte fingeren. Sveip ned for å knuse. Trykk **Tukle** for menyen.
 
 Det som faller i sjøen, teller ikke.
 
