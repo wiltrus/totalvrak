@@ -42,7 +42,7 @@ Hold telefonen på høykant.
 
 | Dra og slipp | Pressa | Tukle |
 | --- | --- | --- |
-| ![En isbjørn senkes ned på et rosa hotell i Lofoten, på mobil](bilder/mobil-dra.jpg) | ![Pressa på vei ned over hus og bil i Bergen, på mobil](bilder/mobil-presse.jpg) | ![Menyen for fysikk ligger under spillet på mobil](bilder/mobil-tukle.jpg) |
+| ![Et rosa hotell senkes ned på en rorbu i Lofoten, på mobil](bilder/mobil-dra.jpg) | ![Pressa knuser hotellet, et hus og rorbua i Lofoten, på mobil](bilder/mobil-presse.jpg) | ![Menyen for fysikk ligger under spillet på mobil](bilder/mobil-tukle.jpg) |
 
 ## Hvorfor ligger dette her?
 

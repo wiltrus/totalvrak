@@ -114,26 +114,28 @@ kbd{display:inline-block;font:400 24px/.8 var(--tall);background:#000;color:#fff
 body:not(.finger) .for-ber,.finger .for-mus{display:none}
 .finger :is(#hud,.lapp,#knapper) kbd{display:none}.finger #knapper button{padding:9px 14px 12px;font-size:25px}.finger #press{padding:10px 14px 12px}
 
-.smal{--kant:12px;--ned:calc(14px + var(--b,0px) + env(safe-area-inset-bottom))}
-.smal #konto{min-width:0;height:99px;width:calc(100vw - 2*var(--kant) - 112px);padding:6px 11px 10px;top:calc(var(--kant) + env(safe-area-inset-top))}.smal #saldo{font-size:44px;margin:7px 0 9px}.smal #strek{height:11px}
-.smal #klokke{min-width:96px;height:99px;padding:6px 11px 9px;top:calc(var(--kant) + env(safe-area-inset-top))}.smal #tid{font-size:58px;margin:7px 0 2px}.smal :is(#kontonavn,#klokkenavn){font-size:18px}
-.smal #varsel{top:calc(116px + env(safe-area-inset-top));font-size:28px;padding:6px 13px 9px}
-.smal #sek{right:var(--kant);top:calc(116px + env(safe-area-inset-top))}.smal #sek p{font-size:25px;padding:3px 10px 5px}
-.smal #press{left:50%;top:auto;bottom:var(--ned);transform:translateX(-50%);flex-direction:column;gap:5px;width:min(164px,calc(100vw - 226px));min-height:58px;justify-content:center;font:400 32px/.8 var(--tall);padding:8px 16px 11px;opacity:1}.smal #press.klar{font-size:40px}.smal #press i{margin:0}.smal #press.klar i{display:none}.smal #press u{width:14px;height:11px}
-.smal #knapper{left:var(--kant);right:var(--kant);bottom:var(--ned);justify-content:space-between;pointer-events:none}.smal #knapper button{pointer-events:auto;min-height:46px}.smal.justerer #knapper{justify-content:flex-end}
-.smal #hint,.smal #hint.ved{left:50%;right:auto;top:auto;bottom:calc(var(--ned) + 76px);transform:translateX(-50%);max-width:calc(100vw - 40px);font-size:25px;text-align:center}
-.smal .lapp{font-size:19px;padding:3px 8px 5px}.smal .lapp b{font-size:31px}.smal .lapp i{font-size:18px}.smal #dytt{font-size:25px;padding:8px 14px 11px}
-.smal #stedkort{width:calc(100vw - 32px)!important;max-width:420px;top:100px;transform:translateX(-50%);padding:9px 16px 13px!important}.smal #stedkort h2{font-size:min(38px,9.6vw)!important;margin:5px 0 7px;white-space:nowrap}.smal #stedkort .om{font-size:23px!important}.smal #stedkort .vri{font-size:21px!important;margin-top:8px;padding-top:7px}.smal #stedkort .vri b{font-size:26px!important;margin-bottom:2px}.smal #stedkort .slik{display:none}.smal.justerer #stedkort{visibility:hidden}
-.smal .slik{font-size:29px;gap:8px;margin-top:13px}.smal .slik kbd{font-size:25px}
-.smal #stor{right:20px;top:32%;font-size:190px}.smal #feir{top:calc(128px + env(safe-area-inset-top));padding:10px 22px 20px}.smal #feir b{font-size:84px}
-.smal #forside{top:auto;width:100%;padding:0 var(--kant) calc(16px + env(safe-area-inset-bottom));align-items:center}.smal #forside .kort{max-width:520px;padding:16px 20px 22px}.smal #forside h1{font-size:min(23vw,120px);margin:.06em 0 .14em}.smal #forside .om{font-size:25px}.smal #forside .neste{font-size:22px;margin-top:10px;padding-top:9px}.smal #forside .knapp{margin-top:15px;flex:1;text-align:center}
-.smal #forside:not([hidden])~#knapper{top:calc(var(--kant) + env(safe-area-inset-top));bottom:auto}
-.smal #slutt{flex-direction:column;bottom:var(--b,0px)}.smal #slutt .bilde{margin:0 0 -12px;padding:10px 10px 0}.smal #slutt .bilde p{font-size:21px;padding:6px 2px 8px}.smal #slutt .dom{width:min(480px,calc(100vw - 28px));padding:22px 20px 20px}.smal #slutt .lang h2{font-size:50px;margin:5px 0 12px}.smal #slutt .dom>p{font-size:23px}.smal #slutt dl{font-size:22px;margin-top:11px}.smal #slutt .rad{flex-wrap:nowrap;gap:10px}.smal #slutt .rad .knapp{font-size:38px;padding-left:14px;padding-right:14px;margin-top:16px;flex:1;text-align:center}.smal #slutt .rad .liten{margin-top:16px;white-space:nowrap}
+.smal{--kant:10px;--topp:calc(10px + env(safe-area-inset-top));--ned:calc(12px + var(--b,0px) + env(safe-area-inset-bottom));--vann:calc(var(--ned) + 58px)}
+.smal :is(.kort,#konto,#klokke){box-shadow:0 0 0 2px #000,4px 4px 0 2px #0000003a}
+.smal :is(#kontonavn,#klokkenavn){display:none}
+.smal #konto{min-width:0;height:42px;width:178px;padding:5px 10px 0;top:var(--topp)}.smal #saldo{font-size:31px;margin:2px 0 6px}.smal #strek{height:6px;box-shadow:0 0 0 1.5px #000}
+.smal #klokke{min-width:58px;height:42px;padding:4px 10px 0;top:var(--topp);text-align:center}.smal #tid{font-size:42px;margin:4px 0 0}
+.smal #varsel{left:var(--kant);top:calc(var(--topp) + 52px);transform:none;font-size:20px;padding:3px 9px 5px}
+.smal #sek{right:var(--kant);top:calc(var(--topp) + 52px);gap:6px}.smal #sek p{font-size:20px;padding:2px 8px 4px;box-shadow:0 0 0 2px #000}.smal #varsel:not([hidden])~#sek{top:calc(var(--topp) + 84px)}
+.smal .lapp{font-size:16px;padding:2px 7px 4px;box-shadow:0 0 0 2px #000}.smal .lapp b{font-size:23px;margin-top:1px}.smal .lapp b i.par{display:inline-block;font:400 18px/1 var(--tall);margin:0 0 0 6px;padding:0 5px 2px;box-shadow:none;vertical-align:2px}.smal .lapp.svak{opacity:.3}
+.smal #prat{font-size:15px;max-width:112px;padding:3px 6px 4px}.smal .fly{font-size:25px;box-shadow:0 0 0 2px #d8322c;padding:0 7px 4px}
+.smal #press{left:50%;top:auto;bottom:var(--ned);transform:translateX(-50%);flex-direction:column;gap:4px;width:136px;height:46px;justify-content:center;font:400 25px/.8 var(--tall);padding:5px 12px 8px;opacity:1;box-shadow:0 0 0 2px #000}.smal #press.klar{font-size:33px}.smal #press i{margin:0}.smal #press.klar i{display:none}.smal #press u{width:12px;height:8px}
+.smal #knapper{left:var(--kant);right:var(--kant);bottom:var(--ned);justify-content:space-between;pointer-events:none}.smal #knapper button{pointer-events:auto;height:44px;min-width:64px;font-size:20px;padding:4px 10px 7px;box-shadow:0 0 0 2px #000}.smal.justerer #knapper{justify-content:flex-end}
+.smal #hint,.smal #hint.ved{left:50%;right:auto;top:auto;bottom:var(--vann);transform:translateX(-50%);max-width:calc(100vw - 24px);font-size:19px;padding:4px 10px 6px;text-align:center;text-wrap:nowrap}.smal #hint.ved{box-shadow:0 0 0 2px #000}.smal.opptatt #hint{visibility:hidden}
+.smal #hvorfor{left:var(--kant);top:auto;bottom:var(--vann);font-size:22px;padding:3px 9px 5px;box-shadow:0 0 0 2px #000}.smal #dytt{left:auto;right:var(--kant);top:auto;bottom:var(--vann);font-size:19px;padding:5px 9px 7px;box-shadow:0 0 0 2px #000}.smal #dytt b{font-size:22px;margin-left:7px}
+.smal #stedkort{left:50%;top:auto;bottom:var(--vann);transform:translateX(-50%);width:max-content!important;max-width:calc(100vw - 24px);padding:6px 14px 9px!important;text-align:center;font-size:16px}.smal #stedkort h2{font-size:29px!important;margin:3px 0 2px;white-space:nowrap}.smal #stedkort :is(.om,.slik){display:none}.smal #stedkort .vri{font-size:17px!important;margin:5px 0 0;padding:0;border:0;text-wrap:balance}.smal #stedkort .vri b{display:inline;font:inherit;font-size:17px!important;margin:0}.smal #stedkort .vri b::after{content:'. '}.smal.justerer #stedkort{visibility:hidden}
+.smal .slik{font-size:24px;gap:7px;margin-top:11px}.smal .slik kbd{font-size:21px;padding:1px 7px 4px}
+.smal #stor{right:16px;top:24%;font-size:120px}.smal #feir{top:calc(var(--topp) + 52px);padding:6px 18px 14px}.smal #feir p{font-size:20px}.smal #feir b{font-size:58px}
+.smal #forside{top:auto;width:100%;padding:0 var(--kant) calc(12px + env(safe-area-inset-bottom));align-items:center}.smal #forside .kort{max-width:460px;padding:12px 16px 18px}.smal #forside h1{font-size:min(19vw,110px);margin:.05em 0 .12em}.smal #forside .om{font-size:20px}.smal #forside .neste{display:none}.smal #forside .knapp{margin-top:13px;flex:1;text-align:center;font-size:34px;padding:8px 20px 13px}.smal #forside dl{font-size:19px;margin-top:9px}.smal #forside .prikker{margin-top:13px}
+.smal #forside:not([hidden])~#knapper{top:var(--topp);bottom:auto}
+.smal #slutt{flex-direction:column;bottom:var(--b,0px)}.smal #slutt .bilde{margin:0 0 -10px;padding:9px 9px 0}.smal #slutt .bilde p{font-size:18px;padding:5px 2px 6px}.smal #slutt .bilde b{font-size:27px}.smal #slutt .dom{width:min(420px,calc(100vw - 32px));padding:18px 18px 18px}.smal #slutt .lang h2{font-size:40px;margin:4px 0 9px}.smal #slutt .dom>p{font-size:19px}.smal #slutt dl{font-size:19px;margin-top:8px}.smal #slutt .dom .tukle{font-size:19px;margin-top:10px}.smal #slutt .liten{font-size:19px}.smal #slutt .prikker{margin-top:12px}.smal #slutt .rad{flex-wrap:nowrap;gap:10px}.smal #slutt .rad .knapp{font-size:34px;padding:8px 14px 13px;margin-top:13px;flex:1;text-align:center}.smal #slutt .rad .liten{margin-top:13px;white-space:nowrap}
 .smal #slutt:not([hidden])~#knapper{display:none}
-.smal #varsel:not([hidden])~#sek{top:calc(160px + env(safe-area-inset-top))}
-
-.smal.justerer :is(#kontonavn,#klokkenavn,#strek,.lapp i:not(.par)){display:none}.smal.justerer :is(#konto,#klokke){height:50px;padding-top:4px}.smal.justerer #tid{font-size:46px}.smal.justerer :is(#varsel,#sek){top:calc(70px + env(safe-area-inset-top))}.smal.justerer #varsel:not([hidden])~#sek{top:calc(112px + env(safe-area-inset-top))}
-.smal.justerer{--ned:calc(10px + var(--b,0px))}.smal.justerer #press{gap:4px;min-height:44px;padding:5px 12px 7px;font-size:26px}.smal.justerer #press u{height:8px}.smal.justerer #knapper button{min-height:42px;padding:6px 12px 9px}
+.smal.justerer{--ned:calc(8px + var(--b,0px))}.smal.justerer :is(#hint,#hvorfor,#prat){display:none}.smal.justerer #press{height:40px}.smal.justerer #knapper button{height:38px}
+@media (min-width:600px){.smal :is(#konto,#klokke,#varsel,#sek,#feir,#forside .kort,#slutt .kort),.smal:not(.justerer) :is(#press,#knapper,#hint,#hvorfor,#dytt,#stedkort){zoom:1.5}.smal .lapp{font-size:24px;padding:3px 10px 6px}.smal .lapp b{font-size:34px}.smal .lapp b i.par{font-size:27px}.smal #prat{font-size:22px;max-width:168px}}
 
 #juster{position:fixed;right:0;top:0;bottom:0;width:264px;z-index:60;background:#fff;color:#000;box-shadow:0 0 0 3px #000;display:flex;flex-direction:column;font:400 18px/1.05 VT323,ui-monospace,Menlo,monospace;cursor:default}
 #juster h3{font:400 25px/.9 var(--tall);margin-bottom:7px}
@@ -223,6 +225,6 @@ body.justerer:not(.smal) #varsel{top:88px}
 <script>const OFFENTLIG=1</script>
 <script>(()=>{const v=()=>{const h=innerHeight>innerWidth,b=Math[h?'min':'max'](screen.width,screen.height);return innerWidth/b};
 if(self!==top&&location.hash!=='#inni'&&matchMedia('(hover:none) and (pointer:coarse)').matches&&v()>1.25){document.body.innerHTML='';const f=document.createElement('iframe');f.src=location.pathname+location.search+'#inni';f.title='Totalvrak';f.allow='autoplay; web-share';const m=()=>{const s=Math.max(1,v());f.style.cssText=`position:fixed;left:0;top:0;border:0;width:${innerWidth/s}px;height:${innerHeight/s}px;transform-origin:0 0;transform:scale(${s})`};m();addEventListener('resize',m);document.body.append(f)}
-else{const s=document.createElement('script');s.src='spill.js?v=56a614f3';document.body.append(s)}})()</script>
+else{const s=document.createElement('script');s.src='spill.js?v=30c600ab';document.body.append(s)}})()</script>
 </body>
 </html>
