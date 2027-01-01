@@ -18,6 +18,7 @@ Du får et sted, en sum og noen sekunder. Knus for hele summen før tiden går u
 | **Klikk** | Slipp den på brygga |
 | **W** | Knus alt som står der |
 | **L** | Lyd av og på |
+| **M** | Meny der du kan skru på alt i spillet. Endringene forsvinner når du laster siden på nytt |
 
 Det som faller i sjøen, teller ikke.
 
