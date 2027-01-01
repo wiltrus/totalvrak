@@ -31,4 +31,4 @@ Det som faller i sjøen, teller ikke.
 
 ## Hvorfor ligger dette her?
 
-Spillet må hentes fra et åpent sted for å virke på nett, og det stedet er her. Alt ligger i én fil, `index.html`. Den er laget for å spilles, ikke for å leses.
+Spillet må hentes fra et åpent sted for å virke på nett, og det stedet er her. Filene er laget for å spilles, ikke for å leses.
