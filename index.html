@@ -221,6 +221,8 @@ body.justerer:not(.smal) #varsel{top:88px}
 <p id="laster">Laster …</p>
 <aside id="juster" hidden></aside>
 <script>const OFFENTLIG=1</script>
-<script src="spill.js?v=56a614f3"></script>
+<script>(()=>{const v=()=>{const h=innerHeight>innerWidth,b=Math[h?'min':'max'](screen.width,screen.height);return innerWidth/b};
+if(self!==top&&location.hash!=='#inni'&&matchMedia('(hover:none) and (pointer:coarse)').matches&&v()>1.25){document.body.innerHTML='';const f=document.createElement('iframe');f.src=location.pathname+location.search+'#inni';f.title='Totalvrak';f.allow='autoplay; web-share';const m=()=>{const s=Math.max(1,v());f.style.cssText=`position:fixed;left:0;top:0;border:0;width:${innerWidth/s}px;height:${innerHeight/s}px;transform-origin:0 0;transform:scale(${s})`};m();addEventListener('resize',m);document.body.append(f)}
+else{const s=document.createElement('script');s.src='spill.js?v=56a614f3';document.body.append(s)}})()</script>
 </body>
 </html>
